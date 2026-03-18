@@ -1,0 +1,5 @@
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen80/tpkroot/bin/mobile-controller.dll
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen80/tpkroot/bin/mobile-controller.pdb
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen80/tpkroot/mobile-controller.deps.json
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen80/tpkroot/tizen-manifest.xml
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen80/org.tizen.frametvapp-1.0.0.tpk

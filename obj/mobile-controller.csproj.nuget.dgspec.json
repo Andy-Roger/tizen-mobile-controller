@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/andykatsikapes/Desktop/mobile-controller/mobile-controller.csproj": {}
+  },
+  "projects": {
+    "/Users/andykatsikapes/Desktop/mobile-controller/mobile-controller.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/andykatsikapes/Desktop/mobile-controller/mobile-controller.csproj",
+        "projectName": "mobile-controller",
+        "projectPath": "/Users/andykatsikapes/Desktop/mobile-controller/mobile-controller.csproj",
+        "packagesPath": "/Users/andykatsikapes/.nuget/packages/",
+        "outputPath": "/Users/andykatsikapes/Desktop/mobile-controller/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/andykatsikapes/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "tizen80"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "tizen80": {
+            "targetAlias": "tizen80",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "tizen80": {
+          "targetAlias": "tizen80",
+          "dependencies": {
+            "Tizen.NET": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.0.17508, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/andykatsikapes/.tizen-extension-platform/server/sdktools/dotnet/sdk/9.0.304/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

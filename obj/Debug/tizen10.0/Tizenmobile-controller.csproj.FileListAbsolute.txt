@@ -1,0 +1,5 @@
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/tpkroot/bin/mobile-controller.dll
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/tpkroot/bin/mobile-controller.pdb
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/tpkroot/mobile-controller.deps.json
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/tpkroot/tizen-manifest.xml
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/org.tizen.mobilecontroller-1.0.0.tpk

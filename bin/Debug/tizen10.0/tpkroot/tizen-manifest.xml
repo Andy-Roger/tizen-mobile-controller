@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns="http://tizen.org/ns/packages" api-version="10" package="org.tizen.mobilecontroller" version="1.0.0">
+  <profile name="tv-samsung"/>
+  <ui-application appid="org.tizen.mobilecontroller" exec="mobile-controller.dll" type="dotnet" multiple="false" taskmanage="true" nodisplay="false">
+    <label>Mobile Controller</label>
+  </ui-application>
+</manifest>

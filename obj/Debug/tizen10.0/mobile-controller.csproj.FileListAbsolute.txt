@@ -1,0 +1,11 @@
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/mobile-controller.deps.json
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/mobile-controller.dll
+/Users/andykatsikapes/Desktop/mobile-controller/bin/Debug/tizen10.0/mobile-controller.pdb
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.csproj.AssemblyReference.cache
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.AssemblyInfoInputs.cache
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.AssemblyInfo.cs
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.csproj.CoreCompileInputs.cache
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/XamlC.stamp
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.dll
+/Users/andykatsikapes/Desktop/mobile-controller/obj/Debug/tizen10.0/mobile-controller.pdb

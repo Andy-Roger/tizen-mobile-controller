@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "XHgayuMFIlU=",
+  "success": true,
+  "projectFilePath": "/Users/andykatsikapes/Desktop/mobile-controller/mobile-controller.csproj",
+  "expectedPackageFiles": [
+    "/Users/andykatsikapes/.nuget/packages/microsoft.netcore.platforms/3.1.0/microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "/Users/andykatsikapes/.nuget/packages/tizen.net/10.0.0.17508/tizen.net.10.0.0.17508.nupkg.sha512",
+    "/Users/andykatsikapes/.nuget/packages/tizen.net.api8/8.0.0.15631/tizen.net.api8.8.0.0.15631.nupkg.sha512"
+  ],
+  "logs": []
+}

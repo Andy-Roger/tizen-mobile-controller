@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": "Tizen,Version=v8.0/",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    "Tizen,Version=v8.0": {},
+    "Tizen,Version=v8.0/": {
+      "mobile-controller/1.0.0": {
+        "dependencies": {
+          "Tizen.NET": "10.0.0.17508"
+        },
+        "runtime": {
+          "mobile-controller.dll": {}
+        }
+      },
+      "Microsoft.NETCore.Platforms/3.1.0": {},
+      "Tizen.NET/10.0.0.17508": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "3.1.0",
+          "Tizen.NET.API8": "8.0.0.15631"
+        }
+      },
+      "Tizen.NET.API8/8.0.0.15631": {}
+    }
+  },
+  "libraries": {
+    "mobile-controller/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.NETCore.Platforms/3.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z7aeg8oHln2CuNulfhiLYxCVMPEwBl3rzicjvIX+4sUuCwvXw5oXQEtbiU2c0z4qYL5L3Kmx0mMA/+t/SbY67w==",
+      "path": "microsoft.netcore.platforms/3.1.0",
+      "hashPath": "microsoft.netcore.platforms.3.1.0.nupkg.sha512"
+    },
+    "Tizen.NET/10.0.0.17508": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sEFJb1Pre8Li06CkvE4ub/ifd4WS3eZfJxHojiUK57mTewmx/PWv3Tm4x6v6hj+N97+FmeoBcrIhYNh8bB8goQ==",
+      "path": "tizen.net/10.0.0.17508",
+      "hashPath": "tizen.net.10.0.0.17508.nupkg.sha512"
+    },
+    "Tizen.NET.API8/8.0.0.15631": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kFYlBLkUXEp6f+nU6BvLj0r/kmqIsb8nBErvEUCF63NZB3U9rkijrXbZXU8oCKEl5xJ5JZv3atigDEAZhnfZTQ==",
+      "path": "tizen.net.api8/8.0.0.15631",
+      "hashPath": "tizen.net.api8.8.0.0.15631.nupkg.sha512"
+    }
+  }
+}
